@@ -4,13 +4,13 @@
 class Gg < Formula
   desc "A Rust CLI utility for quick git operations"
   homepage "https://github.com/frankwiles/gg"
-  version "0.4.1"
+  version "0.4.2"
   license "MIT"
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://github.com/frankwiles/gg/releases/download/v0.4.1/gg-macos-x86_64"
-    sha256 "3781fa8def4e6cd25d446afc81f7f7f72ae9b134a5d1ea0466dd7116f3e4f6a3"
+    url "https://github.com/frankwiles/gg/releases/download/v0.4.2/gg-macos-x86_64"
+    sha256 "56ecd55bc80c237376caa2dc70bb3b8b09e1f2b01eb0db7f7ccbb3001e82a63a"
 
     def install
       bin.install "gg-macos-x86_64" => "gg"
@@ -18,8 +18,8 @@ class Gg < Formula
   end
 
   if Hardware::CPU.arm?
-    url "https://github.com/frankwiles/gg/releases/download/v0.4.1/gg-macos-aarch64"
-    sha256 "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
+    url "https://github.com/frankwiles/gg/releases/download/v0.4.2/gg-macos-aarch64"
+    sha256 "81fe42a29ae8f7227041058739b71977de6832366f32ea27f80632064dcccc9d"
 
     def install
       bin.install "gg-macos-aarch64" => "gg"
